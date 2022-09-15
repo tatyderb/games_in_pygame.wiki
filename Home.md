@@ -7,4 +7,5 @@
 
 * [https://github.com/Mekire/pygame-samples/blob/master/four_direction_movement/eight_dir_move_four_dir_anim.py](https://github.com/Mekire/pygame-samples/blob/master/four_direction_movement/eight_dir_move_four_dir_anim.py) - много примеров на разные темы pygame. Но в одну кучу event, model update, draw.
 
+* [https://www.patternsgameprog.com/discover-python-and-patterns-29-software-architecture](https://www.patternsgameprog.com/discover-python-and-patterns-29-software-architecture) - игра обширная, явно не за 2 пары. Описана архитектура (вот на нее ссылка и приведена). Непривычно, по сравнению с другими тьюториалами.
 
