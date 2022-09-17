@@ -9,3 +9,8 @@
 
 * [https://www.patternsgameprog.com/discover-python-and-patterns-29-software-architecture](https://www.patternsgameprog.com/discover-python-and-patterns-29-software-architecture) - игра обширная, явно не за 2 пары. Описана архитектура (вот на нее ссылка и приведена). Непривычно, по сравнению с другими тьюториалами.
 
+# Примеры игр на pygame
+
+* [UNO](https://github.com/nklapste/PY-UNO) - большой проект с ИИ.
+* [UNO](https://github.com/bennuttall/uno) - им я в свое время вдохновилась. bzero, но тоже неплохо.
+
