@@ -9,6 +9,8 @@
 
 * [https://www.patternsgameprog.com/discover-python-and-patterns-29-software-architecture](https://www.patternsgameprog.com/discover-python-and-patterns-29-software-architecture) - игра обширная, явно не за 2 пары. Описана архитектура (вот на нее ссылка и приведена). Непривычно, по сравнению с другими тьюториалами.
 
+* [https://pygame.readthedocs.io/en/latest/10_games/breakout/breakout.html](https://pygame.readthedocs.io/en/latest/10_games/breakout/breakout.html) - breaks, Appication брать отсюда!
+
 # Примеры игр на pygame
 
 * [UNO](https://github.com/nklapste/PY-UNO) - большой проект с ИИ.
