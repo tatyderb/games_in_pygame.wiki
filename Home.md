@@ -29,3 +29,9 @@
 
 * [тьюториал заготовка под Мяу-лабиринт с tkinter](https://www.programmersought.com/article/59875099761/)
 
+* [DnD for me](https://github.com/mpirnat/dndme)
+
+* [battleships](https://github.com/robert/battleships) - Battleships в текстовом виде, есть ютуб видео, неплохой код (совет от Nable)
+
+
+
