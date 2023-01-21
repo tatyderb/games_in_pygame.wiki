@@ -33,5 +33,7 @@
 
 * [battleships](https://github.com/robert/battleships) - Battleships в текстовом виде, есть ютуб видео, неплохой код (совет от Nable)
 
+## PnP ресурсы
 
+* [https://github.com/lwerdna/tabletop](https://github.com/lwerdna/tabletop)
 
